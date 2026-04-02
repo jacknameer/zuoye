@@ -1,0 +1,9 @@
+_cache/
+frontend/node_modules/
+frontend/dist/
+.pytest_cache/
+pytest-cache-files-*/
+__pycache__/
+*.pyc
+.env
+nautilus_trader/
